@@ -1,0 +1,4 @@
+{
+  "AAITS.enabled.name": "Ignorar escala do token",
+  "AAITS.enabled.hint": "Quando ativado, o Automated Animations dimensiona animações OnToken, Active Effects e Auras usando apenas o tamanho do token no grid (largura/altura), ignorando a escala da imagem e a escala do Dynamic Ring."
+}
