@@ -1,0 +1,24 @@
+{
+  "id": "aa-ignore-token-scale",
+  "title": "Automated Animations - Ignore Token Scale",
+  "description": "Faz o Automated Animations dimensionar efeitos OnToken / Active Effects / Auras pelo tamanho do token no grid (width/height), ignorando a escala da imagem (texture scale) e a escala do Dynamic Ring.",
+  "version": "1.0.0",
+  "url": "https://github.com/vinipdiass/aa-ignore-token-scale",
+  "manifest": "https://github.com/vinipdiass/aa-ignore-token-scale/releases/latest/download/module.json",
+  "download": "https://github.com/vinipdiass/aa-ignore-token-scale/releases/download/v1.0.0/module.zip",
+  "readme": "https://github.com/vinipdiass/aa-ignore-token-scale/blob/main/README.md",
+  "bugs": "https://github.com/vinipdiass/aa-ignore-token-scale/issues",
+  "authors": [{ "name": "Vinicius" }],
+  "compatibility": { "minimum": "13", "verified": "14" },
+  "esmodules": ["scripts/main.js"],
+  "languages": [
+    { "lang": "en", "name": "English", "path": "lang/en.json" },
+    { "lang": "pt-BR", "name": "Português (Brasil)", "path": "lang/pt-BR.json" }
+  ],
+  "relationships": {
+    "requires": [
+      { "id": "autoanimations", "type": "module" },
+      { "id": "sequencer", "type": "module" }
+    ]
+  }
+}
