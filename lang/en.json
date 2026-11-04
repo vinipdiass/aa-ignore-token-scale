@@ -1,0 +1,4 @@
+{
+  "AAITS.enabled.name": "Ignore token scale",
+  "AAITS.enabled.hint": "When enabled, Automated Animations sizes OnToken, Active Effect and Aura animations using only the token's grid size (width/height), ignoring the image scale and Dynamic Ring scale."
+}
